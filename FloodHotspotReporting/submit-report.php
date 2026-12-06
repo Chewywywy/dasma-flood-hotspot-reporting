@@ -51,6 +51,8 @@ $barangays = getAllBarangays($pdo);
               <option>Flash Flood</option>
               <option>Clogged Drainage</option>
               <option>Overflowing Creek</option>
+                            <option value="Street Flooding">Street Flooding</option>
+                            <option value="Road Washout">Road Washout</option>
             </select>
           </div>
         </div>

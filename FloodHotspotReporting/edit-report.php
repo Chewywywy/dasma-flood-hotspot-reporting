@@ -53,7 +53,9 @@ $barangays = getAllBarangays($pdo);
             <select name="incident_type" class="w-full px-3 py-2 border rounded-xl text-sm">
               <option <?php echo $report['incident_type']==='Flash Flood'?'selected':''; ?>>Flash Flood</option>
               <option <?php echo $report['incident_type']==='Clogged Drainage'?'selected':''; ?>>Clogged Drainage</option>
-              <option <?php echo $report['incident_type']==='Overflowing Creek'?'selected':''; ?>>Overflowing Creek</option>
+              <option <?php echo $report['incident_type']==='Overflowing Creek', 'Street Flooding', 'Road Washout'?'selected':''; ?>>Overflowing Creek</option>
+                            <option value="Street Flooding" <?= ($report['incident_type'] ?? '') === 'Street Flooding' ? 'selected' : '' ?>>Street Flooding</option>
+                            <option value="Road Washout" <?= ($report['incident_type'] ?? '') === 'Road Washout' ? 'selected' : '' ?>>Road Washout</option>
             </select>
           </div>
         </div>
