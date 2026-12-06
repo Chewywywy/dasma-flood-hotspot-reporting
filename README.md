@@ -26,6 +26,10 @@ A full-stack civic web application built with **PHP (PDO)**, **MySQL**, **Tailwi
 
 ---
 
+Important: After extracting the GitHub ZIP inside htdocs, move the inner FloodHotspotReporting folder out of dasma-flood-hotspot-reporting-main directly into htdocs/FloodHotspotReporting/ (and delete the empty -main folder) so all internal routes and quick demo logins work without a 404 error.
+
+---
+
 ## Project Structure
 
 ```text
